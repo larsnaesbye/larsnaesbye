@@ -3,6 +3,8 @@
 __Motto__: Feet on the ground, nose in the sky, heart on the sleeve.
 
 For fun, I 
-* Play keyboard instruments :musical_keyboard: and compose music :musical_score: for the band [Totemtanz](https://totemtanz.dk). We've just recorded our third album....
+* Play keyboard instruments :musical_keyboard: and compose music :musical_score: for the band [Totemtanz](https://totemtanz.dk).
 * Play TTRPGs :game_die:, currently Exalted 3rd edition
-* Contribute to open source stuff :open_hands: like the amazing [rinex](https://github.com/georust/rinex) crate or trying to make the [Second Life Viewer](https://github.com/secondlife/viewer) more macOS- happy. I haven't found my project-to-maintain-for-a-decade, but I'm open to suggestions!
+* Contribute to open source stuff :open_hands: like the amazing [rinex](https://github.com/georust/rinex) crate or trying to make the [Second Life Viewer](https://github.com/secondlife/viewer) more macOS- happy.
+*
+* I am currently working on sketching out my project-to-maintain-forever.
